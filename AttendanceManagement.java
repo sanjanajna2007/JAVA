@@ -1,4 +1,5 @@
 
+import java.util.Scanner;
 import java.util.ArrayList;
 
 class Student {
@@ -27,16 +28,21 @@ public class AttendanceManagement {
 
         // Creating an ArrayList
         ArrayList<Student> studentList = new ArrayList<>();
+        Scanner sc = new Scanner(System.in);
+        
+        System.out.println("enter a student ID");
+        int id = sc.nextInt();
+        sc.nextLine();
 
-        // Creating student objects
-        Student s1 = new Student(101, "Sanjuu", "Present");
-        Student s2 = new Student(102, "Priya", "Absent");
-        Student s3 = new Student(103, "Arun", "Present");
+        System.out.println("enter student name: ");
+        String name = sc.nextLine();
+    
+        System.out.println("enter student statuus: ");
+        String status = sc.nextLine();
 
         // Adding students to ArrayList
+        Student s1 = new Student(id, name, status);
         studentList.add(s1);
-        studentList.add(s2);
-        studentList.add(s3);
 
         // Initializing counters
         int present = 0;
@@ -79,6 +85,8 @@ public class AttendanceManagement {
 
             System.out.println("Attendance Percentage: "
                     + attendancePercentage + "%");
+                   
+
         }
     }
 }
