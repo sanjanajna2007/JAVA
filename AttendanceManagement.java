@@ -29,6 +29,10 @@ public class AttendanceManagement {
         // Creating an ArrayList
         ArrayList<Student> studentList = new ArrayList<>();
         Scanner sc = new Scanner(System.in);
+        System.out.println("enter a number of students");
+        int n = sc.nextInt();
+        sc.nextLine();
+        for(int i=0; i < n; i++){
         
         System.out.println("enter a student ID");
         int id = sc.nextInt();
@@ -43,6 +47,7 @@ public class AttendanceManagement {
         // Adding students to ArrayList
         Student s1 = new Student(id, name, status);
         studentList.add(s1);
+    }
 
         // Initializing counters
         int present = 0;
