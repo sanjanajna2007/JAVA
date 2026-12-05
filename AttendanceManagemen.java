@@ -41,7 +41,7 @@ public class AttendanceManagemen {
         System.out.println("enter student name: ");
         String name = sc.nextLine();
     
-        Student s1 = 
+        Student s1 = new Student();
         // Adding students to ArrayList
         System.out.println("enter the attendence status: ");
         System.out.println("Enter attendance status:");
