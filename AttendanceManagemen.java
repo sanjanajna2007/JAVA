@@ -10,14 +10,16 @@ class Student {
     ArrayList<String> studentList = new ArrayList<>();
 
 
-    Student(int studentId, String studentName, String attendanceStatus) {
+    Student(int studentId, String studentName, String status) {
         this.studentId = studentId;
         this.studentName = studentName;
+        this.status = status;
     }
 
     void display() {
         System.out.println("Student ID: " + studentId);
         System.out.println("Student Name: " + studentName);
+        System.out.println("attendence status:" +   status);
     }
 }
 
@@ -27,7 +29,7 @@ public class AttendanceManagemen {
     public static void main(String[] args) {
 
         // Creating an ArrayList
-        ArrayList<Student> attendence = new ArrayList<>();
+        ArrayList<Student> studentList = new ArrayList<>();
         Scanner sc = new Scanner(System.in);
         System.out.println("enter a number of students");
         int n = sc.nextInt();
@@ -36,19 +38,19 @@ public class AttendanceManagemen {
         
         System.out.println("enter a student ID");
         int id = sc.nextInt();
-        sc.nextLine();
+        sc.nextInt();
 
         System.out.println("enter student name: ");
         String name = sc.nextLine();
     
-        Student s1 = new Student();
-        // Adding students to ArrayList
-        System.out.println("enter the attendence status: ");
+        // Adding students to ArrayList        
         System.out.println("Enter attendance status:");
         String status = sc.nextLine();
+        
+        Student s1=new Student(id, name, status);
+        studentList.add(s1);
 
-        s1.attendance.add(status);
-    }
+        }
 
         // Initializing counters
         int present = 0;
@@ -62,11 +64,11 @@ public class AttendanceManagemen {
             s.display();
             System.out.println("-------------------------");
 
-            if (s.attendanceStatus.equalsIgnoreCase("Present")) {
+            if (s.status.equalsIgnoreCase("Present")) {
                 System.out.println("Student is present");
                 present++;
             }
-            else if (s.attendanceStatus.equalsIgnoreCase("Absent")) {
+            else if (s.status.equalsIgnoreCase("Absent")) {
                 System.out.println("Student is absent");
                 absent++;
             }
@@ -94,5 +96,6 @@ public class AttendanceManagemen {
                    
 
         }
+        sc.close();
     }
 }
