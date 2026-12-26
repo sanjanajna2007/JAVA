@@ -16,9 +16,9 @@ import java.util.HashMap;
 public class Stringpool{
     public static void main(String[] args) {
         HashMap<String, String> Student = new HashMap<>();
-        student.put("101", "sanjana");
-        student.put("102", "rahul");
+        Student.put("101", "sanjana");
+        Student.put("102", "rahul");
 
-        System.out.println(student);
+        System.out.println(Student);
     }
 }
